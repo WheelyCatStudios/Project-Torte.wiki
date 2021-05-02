@@ -4,7 +4,7 @@
   <h1>Wheely Cat's Torte Wiki</h1>
   <h5>Home to all of your Torte needs</h5>
   <br><br>
-  <img src="https://user-images.githubusercontent.com/50697488/116819251-2ffca600-ab67-11eb-9e99-1fb6d0244d30.jpg">
+  <img src="https://user-images.githubusercontent.com/50697488/116820155-6c320580-ab6b-11eb-887a-309701ae0af3.png">
 
 <table style="width:100%">
 
